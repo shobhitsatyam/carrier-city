@@ -1,0 +1,61 @@
+/* Floating Actions */
+.floating-actions-container {
+  position: fixed;
+  bottom: 1.75rem;
+  right: 1.75rem;
+  z-index: 999;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  align-items: flex-end;
+}
+
+.floating-btn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.2);
+  transition: all var(--transition-normal);
+  color: #ffffff;
+  position: relative;
+}
+
+.floating-btn:hover {
+  transform: translateY(-4px) scale(1.08);
+}
+
+.floating-whatsapp {
+  background: #25d366;
+  box-shadow: 0 8px 25px rgba(37, 211, 102, 0.45);
+}
+
+.floating-appointment {
+  background: var(--primary);
+  box-shadow: 0 8px 25px rgba(67, 0, 255, 0.4);
+}
+
+.floating-tooltip {
+  position: absolute;
+  right: 60px;
+  background: rgba(9, 38, 94, 0.95);
+  color: #ffffff;
+  font-size: 0.78rem;
+  font-weight: 700;
+  padding: 0.35rem 0.75rem;
+  border-radius: var(--radius-sm);
+  white-space: nowrap;
+  pointer-events: none;
+  opacity: 0;
+  transform: translateX(10px);
+  transition: all var(--transition-fast);
+}
+
+.floating-btn:hover .floating-tooltip {
+  opacity: 1;
+  transform: translateX(0);
+}

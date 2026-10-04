@@ -1,0 +1,14 @@
+[
+  {
+    "id": "apt-1791117441308",
+    "name": "Harpreet Singh",
+    "email": "harpreet@example.com",
+    "phone": "+91 9876543210",
+    "serviceType": "Career Strategy Consultation",
+    "preferredDate": "2026-04-10",
+    "preferredTime": "Morning (10:00 AM - 1:00 PM)",
+    "notes": "Need guidance for MNC tech interviews",
+    "status": "Confirmed",
+    "createdAt": "2026-10-04T12:37:21.308Z"
+  }
+]
