@@ -39,16 +39,15 @@ export default function AboutSection({ onOpenApply }) {
             </h2>
 
             <p style={{ fontSize: '1.08rem', color: 'var(--text-secondary)', lineHeight: 1.7, marginBottom: '1.25rem' }}>
-              Career City is an employment agency that has been connecting job seekers with 
-              top employers for over 5 years. Our team of experienced recruiters is dedicated to 
-              helping individuals find their dream jobs and helping companies find the right talent 
-              to grow their business.
+              Career City is a Pan-India Recruitment &amp; Talent Acquisition Partner specializing in 
+              Banking, NBFC, Wealth Management, Asset Management, Insurance, and Financial Services. 
+              For over 5 years, our experienced recruiters have been connecting financial talent with 
+              top private banks, Small Finance Banks, broking firms, and institutions nationwide.
             </p>
 
             <p style={{ color: 'var(--text-muted)', lineHeight: 1.65 }}>
-              Headquartered at Dhandra Road, Ludhiana, we bridge the gap between human aspiration 
-              and enterprise growth. We understand the specific pulse of regional and national markets, 
-              ensuring every hire creates compounding value.
+              Headquartered at Main Head office Star Road, Ludhiana Punjab- 141116, we bridge the gap between financial career aspiration 
+              and institutional growth across B2B franchise acquisition, B2C retail &amp; affluent banking, and leadership mandates.
             </p>
 
             {/* Mission Card (From original text) */}

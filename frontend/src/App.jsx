@@ -3,6 +3,7 @@ import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import CarouselSection from './components/CarouselSection';
 import AboutSection from './components/AboutSection';
+import IndustryExpertise from './components/IndustryExpertise';
 import WhyChooseSection from './components/WhyChooseSection';
 import AgencyOverview from './components/AgencyOverview';
 import ServicesSection from './components/ServicesSection';
@@ -78,7 +79,13 @@ export default function App() {
           onOpenApply={() => handleOpenApply(null)}
         />
 
-        {/* 5. Why To Choose Career City (6 Cards) */}
+        {/* 5. Industry Expertise – What We Recruit For */}
+        <IndustryExpertise
+          onSelectSector={handleHeroSearch}
+          onOpenApply={() => handleOpenApply(null)}
+        />
+
+        {/* 6. Why To Choose Career City (6 Cards) */}
         <WhyChooseSection />
 
         {/* 6. Agency Overview (Welcome & 3 Pillars) */}

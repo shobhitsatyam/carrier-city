@@ -6,41 +6,41 @@ export default function ServicesSection({ onOpenApply, onOpenAppointment }) {
   const services = [
     {
       icon: Clock,
-      title: 'Temporary & Contract Placements',
-      desc: 'Looking for flexible work or rapid workforce scaling? We provide seamless temporary and contract staffing across retail, manufacturing, logistics, and tech sprints.',
+      title: 'Pan-India Lateral & Branch Hiring',
+      desc: 'Rapid, high-precision hiring for Private Sector Banks, Small Finance Banks, NBFCs, and Insurance distribution networks across India.',
       features: [
-        'Rapid 24-48 hr candidate deployment',
-        'Fully compliant payroll & labor handling',
-        'Opportunity to convert into full-time roles',
-        'Flexible project-based agreements'
+        'Branch Banking, CASA & Operations teams',
+        'NBFC Sales, Credit & Collections talent',
+        'Bancassurance & Agency Development',
+        'Multi-city branch launch staffing'
       ],
-      ctaText: 'Apply for Temporary Jobs',
+      ctaText: 'Explore BFSI Openings',
       action: onOpenApply
     },
     {
       icon: UserCheck,
-      title: 'Career Coaching & Resume Review',
-      desc: 'Unlock higher compensation packages and clear your target interviews. Our senior talent strategists review your CV and conduct mock technical and behavioral interviews.',
+      title: 'Financial Career Coaching & CV Review',
+      desc: 'Advance into senior Wealth Management, Priority Banking, or Asset Management roles. Our BFSI talent advisors refine your profile and prepare you for panel interviews.',
       features: [
-        'ATS-optimized resume structuring',
-        '1-on-1 Mock interview sessions',
-        'Salary benchmarking & negotiation coaching',
-        'LinkedIn profile audit & optimization'
+        'BFSI-tailored resume & AUM positioning',
+        'Mock interviews with domain specialists',
+        'Compensation benchmarking & offer advisory',
+        'NISM / certification career mapping'
       ],
       ctaText: 'Book Strategy Session',
       action: onOpenAppointment
     },
     {
       icon: Building,
-      title: 'Employer Job Posting & Talent Sourcing',
-      desc: 'Partner with Career City to fill mission-critical vacancies with verified talent. From specialized technical developers to C-suite and plant operations managers.',
+      title: 'Wealth, Leadership & Franchise Hiring',
+      desc: 'Dedicated talent acquisition for Wealth Managers, Affluent RMs, PMS/AIF Product Specialists, and B2B Franchise & Partner Acquisition leaders.',
       features: [
-        'Direct access to 15,000+ candidate database',
-        'Rigorous technical & behavioral vetting',
+        'Curated network of Wealth & AMC talent',
+        'B2B Franchise & Regional Leader mandates',
         'Confidential executive headhunting',
-        'Custom corporate talent pipeline'
+        'End-to-end Pan-India screening'
       ],
-      ctaText: 'Hire Top Talent',
+      ctaText: 'Hire Financial Talent',
       action: () => {
         const contactElem = document.getElementById('contact');
         if (contactElem) contactElem.scrollIntoView({ behavior: 'smooth' });

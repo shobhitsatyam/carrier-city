@@ -1,13 +1,13 @@
 import React, { useState, useEffect } from 'react';
-import { 
-  Phone, 
-  Mail, 
-  Clock, 
-  MapPin, 
-  Menu, 
-  X, 
-  Briefcase, 
-  Calendar, 
+import {
+  Phone,
+  Mail,
+  Clock,
+  MapPin,
+  Menu,
+  X,
+  Briefcase,
+  Calendar,
   Send,
   MessageCircle
 } from 'lucide-react';
@@ -35,14 +35,10 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
         <div className="container">
           <div className="top-bar-inner">
             <div className="top-bar-left">
-              <span className="top-bar-badge">Reach Us For Best Opportunities</span>
+              <span className="top-bar-badge">Pan-India BFSI Recruitment</span>
               <a href="tel:+916280420062" className="top-bar-item">
                 <Phone size={13} color="#38bdf8" />
                 <span>+91 6280420062</span>
-              </a>
-              <a href="tel:+917986833038" className="top-bar-item hide-mobile">
-                <Phone size={13} color="#38bdf8" />
-                <span>+91 7986833038</span>
               </a>
               <a href="mailto:careercity02@outlook.com" className="top-bar-item hide-mobile">
                 <Mail size={13} color="#38bdf8" />
@@ -55,7 +51,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
                 <Clock size={13} color="#38bdf8" />
                 <span>Available 24x7</span>
               </span>
-              <a 
+              <a
                 href="https://wa.me/916280420062?text=Hello%20Career%20City,%20I%20am%20looking%20for%20a%20job%20or%20recruitment%20services."
                 target="_blank"
                 rel="noopener noreferrer"
@@ -84,6 +80,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
               <ul className="nav-links">
                 <li><a href="#hero" className="nav-link">Home</a></li>
                 <li><a href="#about" className="nav-link">About Us</a></li>
+                <li><a href="#expertise" className="nav-link">Expertise</a></li>
                 <li><a href="#why-choose" className="nav-link">Why Choose Us</a></li>
                 <li><a href="#services" className="nav-link">Services</a></li>
                 <li><a href="#jobs" className="nav-link">Job Openings</a></li>
@@ -93,7 +90,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
 
             {/* Action Buttons */}
             <div className="nav-actions">
-              <button 
+              <button
                 onClick={onOpenAppointment}
                 className="btn btn-outline-primary btn-sm hide-mobile"
               >
@@ -101,7 +98,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
                 <span>Book Consultation</span>
               </button>
 
-              <button 
+              <button
                 onClick={onOpenApply}
                 className="btn btn-primary btn-sm"
               >
@@ -109,7 +106,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
                 <span>Apply / Upload CV</span>
               </button>
 
-              <button 
+              <button
                 className="mobile-toggle"
                 onClick={() => setMobileMenuOpen(true)}
                 aria-label="Open navigation menu"
@@ -136,6 +133,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
         <ul className="drawer-links">
           <li><a href="#hero" className="drawer-link" onClick={closeMenu}>Home</a></li>
           <li><a href="#about" className="drawer-link" onClick={closeMenu}>About Us</a></li>
+          <li><a href="#expertise" className="drawer-link" onClick={closeMenu}>Industry Expertise</a></li>
           <li><a href="#why-choose" className="drawer-link" onClick={closeMenu}>Why Choose Us</a></li>
           <li><a href="#services" className="drawer-link" onClick={closeMenu}>Our Services</a></li>
           <li><a href="#jobs" className="drawer-link" onClick={closeMenu}>Job Openings</a></li>
@@ -143,7 +141,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
         </ul>
 
         <div className="drawer-actions">
-          <button 
+          <button
             onClick={() => { closeMenu(); onOpenAppointment(); }}
             className="btn btn-outline-primary"
             style={{ width: '100%' }}
@@ -151,7 +149,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
             <Calendar size={16} />
             <span>Book Consultation</span>
           </button>
-          <button 
+          <button
             onClick={() => { closeMenu(); onOpenApply(); }}
             className="btn btn-primary"
             style={{ width: '100%' }}
@@ -159,8 +157,8 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
             <Send size={16} />
             <span>Apply Now</span>
           </button>
-          <a 
-            href="tel:+916280420062" 
+          <a
+            href="tel:+916280420062"
             className="btn btn-navy"
             style={{ width: '100%', marginTop: '0.5rem' }}
           >

@@ -14,9 +14,9 @@ export default function AgencyOverview({ onOpenApply, onOpenAppointment }) {
               Welcome to Career City Employment Agency
             </h2>
             <p className="agency-hero-desc">
-              We connect job seekers with top employers. Find your next career opportunity with Career City. 
-              Our personalized placement engine bridges talent across IT, Sales, Manufacturing, Accounts, 
-              and Corporate Operations.
+              Connecting Talent. Building Financial Careers. As a Pan-India Recruitment &amp; Talent Acquisition Partner, 
+              our placement engine connects professionals across Banking, NBFC, Wealth Management, Asset Management, 
+              Insurance, B2B Franchise Acquisition, and B2C Retail &amp; Affluent Business.
             </p>
             <div style={{ display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
               <a href="#jobs" className="btn btn-white">
@@ -60,8 +60,8 @@ export default function AgencyOverview({ onOpenApply, onOpenAppointment }) {
             </div>
             <h4 className="pillar-title">Browse Job Listings</h4>
             <p className="pillar-desc">
-              Search and apply for jobs in your industry and location. 
-              Filter through verified vacancies across Ludhiana, Punjab, and major Indian tech hubs.
+              Search and apply for BFSI jobs across your domain and preferred city. 
+              Filter through verified vacancies across Ludhiana, Punjab, and Pan-India financial hubs.
             </p>
             <a href="#jobs" className="pillar-link">
               <span>View Active Vacancies</span>

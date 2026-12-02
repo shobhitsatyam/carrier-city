@@ -26,9 +26,7 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
           <div className="footer-col">
             <Logo size="md" variant="light" />
             <p className="footer-about-text">
-              Career City is an employment agency connecting ambitious job seekers with 
-              leading corporate employers. For over 5+ years, we have been delivering excellence 
-              in customized recruitment, career coaching, and executive staffing.
+              Connecting Talent. Building Financial Careers. Career City is a Pan-India Recruitment &amp; Talent Acquisition Partner for Banking, NBFC, Wealth Management and Financial Services.
             </p>
             <div style={{ display: 'flex', gap: '0.75rem' }}>
               <a 
@@ -52,6 +50,7 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
             <ul className="footer-links-list">
               <li><a href="#hero" className="footer-link"><ChevronRight size={14} /> Home</a></li>
               <li><a href="#about" className="footer-link"><ChevronRight size={14} /> About Us</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> Industry Expertise</a></li>
               <li><a href="#why-choose" className="footer-link"><ChevronRight size={14} /> Why Choose Us</a></li>
               <li><a href="#services" className="footer-link"><ChevronRight size={14} /> Our Services</a></li>
               <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Browse Job Openings</a></li>
@@ -61,14 +60,15 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
 
           {/* Column 3: Hiring Verticals */}
           <div className="footer-col">
-            <h4>Recruitment Areas</h4>
+            <h4>Industry Expertise</h4>
             <ul className="footer-links-list">
-              <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Information Technology</a></li>
-              <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> HR & Talent Sourcing</a></li>
-              <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Sales & BD Executives</a></li>
-              <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Accounts, Tax & Finance</a></li>
-              <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Operations & Back-Office</a></li>
-              <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Temporary Staffing</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> Banking Sector</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> NBFC &amp; Financial Services</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> Wealth Management &amp; Broking</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> B2B – Franchise Acquisition</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> B2C – Retail &amp; Affluent</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> Asset Management</a></li>
+              <li><a href="#expertise" className="footer-link"><ChevronRight size={14} /> Insurance Sector</a></li>
             </ul>
           </div>
 
@@ -77,15 +77,13 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
             <h4>Head Office</h4>
             <div className="footer-contact-item">
               <MapPin size={18} className="footer-contact-icon" />
-              <span>Plot no 649, Dhandra Enclave, Dhandra Road, District Ludhiana - 141013, Punjab, India</span>
+              <span>Main Head office Star Road, Ludhiana Punjab- 141116</span>
             </div>
 
             <div className="footer-contact-item">
               <Phone size={18} className="footer-contact-icon" />
               <div>
                 <a href="tel:+916280420062" style={{ color: '#ffffff' }}>+91 6280420062</a>
-                <span style={{ margin: '0 0.5rem', color: '#64748b' }}>/</span>
-                <a href="tel:+917986833038" style={{ color: '#ffffff' }}>+91 7986833038</a>
               </div>
             </div>
 
@@ -93,8 +91,6 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
               <Mail size={18} className="footer-contact-icon" />
               <div>
                 <a href="mailto:careercity02@outlook.com" style={{ color: '#ffffff' }}>careercity02@outlook.com</a>
-                <br />
-                <a href="mailto:careercity00@outlook.com" style={{ color: '#94a3b8', fontSize: '0.85rem' }}>careercity00@outlook.com</a>
               </div>
             </div>
 

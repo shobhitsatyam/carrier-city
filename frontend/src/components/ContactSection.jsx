@@ -87,12 +87,8 @@ export default function ContactSection() {
               <div>
                 <div className="contact-item-label">Direct Lines / Inquiries</div>
                 <div className="contact-item-val">
-                  <a href="tel:+916280420062" style={{ color: 'var(--navy)', marginRight: '0.75rem' }}>
+                  <a href="tel:+916280420062" style={{ color: 'var(--navy)' }}>
                     +91 6280420062
-                  </a>
-                  <br />
-                  <a href="tel:+917986833038" style={{ color: 'var(--navy)' }}>
-                    +91 7986833038
                   </a>
                 </div>
                 <div className="contact-item-sub">Available for candidate & corporate calls</div>
@@ -105,14 +101,10 @@ export default function ContactSection() {
                 <Mail size={22} />
               </div>
               <div>
-                <div className="contact-item-label">Official Emails</div>
+                <div className="contact-item-label">Official Email</div>
                 <div className="contact-item-val">
                   <a href="mailto:careercity02@outlook.com" style={{ color: 'var(--navy)' }}>
                     careercity02@outlook.com
-                  </a>
-                  <br />
-                  <a href="mailto:careercity00@outlook.com" style={{ color: 'var(--navy)' }}>
-                    careercity00@outlook.com
                   </a>
                 </div>
                 <div className="contact-item-sub">Send resumes or client requisitions</div>
@@ -125,12 +117,12 @@ export default function ContactSection() {
                 <MapPin size={22} />
               </div>
               <div>
-                <div className="contact-item-label">Registered Corporate Office</div>
+                <div className="contact-item-label">Main Head Office</div>
                 <div className="contact-item-val">
-                  Plot no 649, Dhandra Enclave, Dhandra Road
+                  Main Head office Star Road
                 </div>
                 <div className="contact-item-sub">
-                  District Ludhiana - 141013, Punjab, India
+                  Ludhiana Punjab- 141116
                 </div>
               </div>
             </div>
@@ -165,7 +157,7 @@ export default function ContactSection() {
             <div className="contact-map-card">
               <iframe
                 title="Career City Ludhiana Office Location"
-                src="https://maps.google.com/maps?q=Dhandra%20Road,%20Ludhiana,%20Punjab%20141013&t=&z=13&ie=UTF8&iwloc=&output=embed"
+                src="https://maps.google.com/maps?q=Star%20Road,%20Ludhiana,%20Punjab%20141116&t=&z=14&ie=UTF8&iwloc=&output=embed"
                 allowFullScreen=""
                 loading="lazy"
               ></iframe>
@@ -229,7 +221,7 @@ export default function ContactSection() {
                       id="contact-phone"
                       type="tel" 
                       name="phone" 
-                      placeholder="e.g. +91 7986833038"
+                      placeholder="e.g. +91 6280420062"
                       value={formData.phone}
                       onChange={handleChange}
                     />

@@ -12,9 +12,9 @@ A full-stack employment agency and recruitment platform for **Career City**, com
 | **Tagline** | *Building The Better Career* |
 | **Official Announcement** | *Career City : A World of Talent — Reach Us For Best Career Options* |
 | **Hero Headline** | *Find Your Dream Job Today* |
-| **Head Office Address** | Plot no 649, Dhandra Enclave, Dhandra Road, District Ludhiana - 141013, Punjab, India |
-| **Direct Phone Lines** | `+91 6280420062` / `+91 7986833038` |
-| **Emails** | `careercity02@outlook.com` / `careercity00@outlook.com` |
+| **Head Office Address** | Main Head office Star Road, Ludhiana Punjab- 141116 |
+| **Direct Phone Line** | `+91 6280420062` |
+| **Email** | `careercity02@outlook.com` |
 | **Hours of Operation** | Available 24x7 for any query |
 | **Primary Theme Colors** | Electric Violet (`#4300FF`), Deep Navy (`#09265E`), Sky Accent (`#38bdf8`) |
 
@@ -59,9 +59,9 @@ A full-stack employment agency and recruitment platform for **Career City**, com
 10. **Online Consultation Booking Modal**
     - Active 1-on-1 career consultation scheduler.
 11. **Contact Us Section & Location**
-    - Click-to-call phone numbers (`+91 6280420062` / `+91 7986833038`).
+    - Click-to-call phone number (`+91 6280420062`).
     - Click-to-email links.
-    - Embedded Google Map for Dhandra Road, Ludhiana.
+    - Embedded Google Map for Star Road, Ludhiana Punjab- 141116.
     - Direct WhatsApp floating button.
     - Contact inquiry form connected to Express API.
 12. **Signature Footer**

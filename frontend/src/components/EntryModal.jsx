@@ -39,15 +39,14 @@ export default function EntryModal({ isOpen, onClose, onLearnMore }) {
           </div>
 
           <h3 className="entry-title">
-            Career City : A World of Talent
+            Connecting Talent. Building Financial Careers.
           </h3>
           <h4 className="entry-subtitle">
-            Reach Us For Best Career Options
+            Pan-India BFSI &amp; Financial Services Hiring
           </h4>
 
           <p className="entry-text">
-            Looking for your next promotion or building high-performing corporate teams? 
-            Career City provides premier recruitment consulting across Ludhiana, Punjab & nationwide.
+            Pan-India Recruitment &amp; Talent Acquisition Partner for Banking, NBFC, Wealth Management, Asset Management, Insurance and Financial Services.
           </p>
 
           <div style={{ display: 'flex', flexDirection: 'column', gap: '0.75rem' }}>

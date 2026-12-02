@@ -87,29 +87,37 @@ app.get('/api/health', (req, res) => {
 app.get('/api/info', (req, res) => {
   res.json({
     companyName: 'Career City',
-    tagline: 'Building The Better Career',
-    headline: 'Career City : A World of Talent',
-    subheadline: 'Reach Us For Best Career Options',
-    phoneNumbers: ['+91 6280420062', '+91 7986833038'],
+    tagline: 'Connecting Talent. Building Financial Careers.',
+    headline: 'Connecting Talent. Building Financial Careers.',
+    subheadline: 'Pan-India Recruitment & Talent Acquisition Partner for Banking, NBFC, Wealth Management and Financial Services.',
+    industries: [
+      'Banking Sector',
+      'NBFC & Financial Services',
+      'Wealth Management & Broking',
+      'B2B – Franchise Acquisition',
+      'B2C – Retail & Affluent Business',
+      'Asset Management',
+      'Insurance Sector'
+    ],
+    phoneNumbers: ['+91 6280420062'],
     primaryPhone: '+91 6280420062',
-    alternatePhone: '+91 7986833038',
-    emails: ['careercity02@outlook.com', 'careercity00@outlook.com'],
+    emails: ['careercity02@outlook.com'],
+    email: 'careercity02@outlook.com',
     address: {
-      plot: 'Plot no 649',
-      enclave: 'Dhandra Enclave',
-      road: 'Dhandra Road',
-      district: 'District Ludhiana',
-      pin: '141013',
+      office: 'Main Head office',
+      road: 'Star Road',
+      city: 'Ludhiana',
+      pin: '141116',
       state: 'Punjab',
       country: 'India',
-      fullAddress: 'Plot no 649, Dhandra enclave, Dhandra road, district Ludhiana - 141013, Punjab, India'
+      fullAddress: 'Main Head office Star Road, Ludhiana Punjab- 141116'
     },
     hours: 'Available 24x7 for any query',
     whatsappUrl: 'https://wa.me/916280420062?text=Hi%20Career%20City,%20I%20am%20looking%20for%20career%20assistance.',
     mapCoordinates: {
-      lat: 30.8525,
-      lng: 75.8362,
-      locationName: 'Dhandra Road, Ludhiana'
+      lat: 30.8650,
+      lng: 75.8750,
+      locationName: 'Main Head office Star Road, Ludhiana Punjab- 141116'
     }
   });
 });

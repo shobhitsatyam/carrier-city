@@ -37,17 +37,15 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
           <div className="hero-content">
             <div className="hero-tag">
               <Sparkles size={14} />
-              <span>Career City : A World of Talent</span>
+              <span>Pan-India BFSI Recruitment Partner</span>
             </div>
 
             <h1 className="hero-title">
-              Find Your <span className="highlight">Dream Job</span> Today
+              Connecting Talent. <span className="highlight">Building Financial Careers.</span>
             </h1>
 
             <p className="hero-description">
-              Connecting ambitious talent with leading employers for over 5+ years. 
-              Whether you are taking the next leap in your career or sourcing high-impact corporate teams, 
-              Career City delivers unmatched recruitment precision.
+              Pan-India Recruitment &amp; Talent Acquisition Partner for Banking, NBFC, Wealth Management and Financial Services.
             </p>
 
             {/* Signature Purple Hero Callout Box (from GoDaddy website) */}
@@ -62,7 +60,7 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
                 Building The Better Career
               </h2>
               <p className="hero-callout-sub">
-                Reach us for the best career options across Ludhiana, Punjab & Pan-India.
+                Specialized Pan-India hiring across Banking, NBFC, Wealth Management, Asset Management, Insurance &amp; Franchise Acquisition.
               </p>
               
               <div style={{ display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
@@ -96,13 +94,14 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
                   value={selectedDept}
                   onChange={(e) => setSelectedDept(e.target.value)}
                 >
-                  <option value="All">All Categories</option>
-                  <option value="Information Technology">IT & Software</option>
-                  <option value="Human Resources & Recruitment">HR & Recruitment</option>
-                  <option value="Sales & Business Development">Sales & BD</option>
-                  <option value="Finance & Accounting">Accounts & Finance</option>
-                  <option value="Customer Support & Operations">Customer Support</option>
-                  <option value="Temporary & Contract Placements">Temporary Staffing</option>
+                  <option value="All">All BFSI Sectors</option>
+                  <option value="Banking Sector">Banking Sector</option>
+                  <option value="NBFC & Financial Services">NBFC &amp; Financial Services</option>
+                  <option value="Wealth Management & Broking">Wealth Management &amp; Broking</option>
+                  <option value="B2B – Franchise Acquisition">B2B – Franchise Acquisition</option>
+                  <option value="B2C – Retail & Affluent Business">B2C – Retail &amp; Affluent Business</option>
+                  <option value="Asset Management">Asset Management</option>
+                  <option value="Insurance Sector">Insurance Sector</option>
                 </select>
               </div>
 
@@ -114,10 +113,11 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
                   value={selectedLoc}
                   onChange={(e) => setSelectedLoc(e.target.value)}
                 >
-                  <option value="All">All Locations</option>
+                  <option value="All">All Locations (Pan-India)</option>
+                  <option value="Pan-India">Pan-India</option>
                   <option value="Ludhiana">Ludhiana, Punjab</option>
-                  <option value="Chandigarh">Chandigarh / Mohali</option>
-                  <option value="Remote">Remote</option>
+                  <option value="Chandigarh">Chandigarh / Delhi NCR</option>
+                  <option value="Mumbai">Mumbai / Bengaluru</option>
                 </select>
               </div>
 
@@ -130,7 +130,7 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
             {/* Quick Filter Tags */}
             <div style={{ display: 'flex', alignItems: 'center', gap: '0.5rem', marginTop: '1rem', flexWrap: 'wrap' }}>
               <span style={{ fontSize: '0.8rem', color: 'var(--text-muted)', fontWeight: 600 }}>Popular:</span>
-              {['Talent Acquisition', 'MERN Developer', 'B2B Sales', 'Accounts Executive', 'Temporary Staffing'].map((tag) => (
+              {['Branch Banking', 'Wealth Manager', 'NBFC Credit', 'Bancassurance', 'PMS / AIF', 'Franchise BD'].map((tag) => (
                 <button 
                   key={tag}
                   type="button"
@@ -195,7 +195,7 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
               </div>
               <div>
                 <div className="badge-title">Offer Letter Released!</div>
-                <div className="badge-sub">Senior Recruiter • MNC Ludhiana</div>
+                <div className="badge-sub">Wealth RM • Leading Private Bank</div>
               </div>
             </div>
 
