@@ -40,9 +40,9 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
                 <Phone size={13} color="#38bdf8" />
                 <span>+91 6280420062</span>
               </a>
-              <a href="mailto:careercity02@outlook.com" className="top-bar-item hide-mobile">
+              <a href="mailto:info@careercity.co.in" className="top-bar-item hide-mobile">
                 <Mail size={13} color="#38bdf8" />
-                <span>careercity02@outlook.com</span>
+                <span>info@careercity.co.in</span>
               </a>
             </div>
 

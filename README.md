@@ -14,7 +14,7 @@ A full-stack employment agency and recruitment platform for **Career City**, com
 | **Hero Headline** | *Find Your Dream Job Today* |
 | **Head Office Address** | Main Head office Star Road, Ludhiana Punjab- 141116 |
 | **Direct Phone Line** | `+91 6280420062` |
-| **Email** | `careercity02@outlook.com` |
+| **Email** | `info@careercity.co.in` |
 | **Hours of Operation** | Available 24x7 for any query |
 | **Primary Theme Colors** | Electric Violet (`#4300FF`), Deep Navy (`#09265E`), Sky Accent (`#38bdf8`) |
 

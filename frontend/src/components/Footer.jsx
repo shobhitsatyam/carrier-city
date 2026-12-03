@@ -91,7 +91,7 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
             <div className="footer-contact-item">
               <Mail size={18} className="footer-contact-icon" />
               <div>
-                <a href="mailto:careercity02@outlook.com" style={{ color: '#ffffff' }}>careercity02@outlook.com</a>
+                <a href="mailto:info@careercity.co.in" style={{ color: '#ffffff' }}>info@careercity.co.in</a>
               </div>
             </div>
 

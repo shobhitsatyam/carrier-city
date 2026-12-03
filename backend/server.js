@@ -101,8 +101,8 @@ app.get('/api/info', (req, res) => {
     ],
     phoneNumbers: ['+91 6280420062'],
     primaryPhone: '+91 6280420062',
-    emails: ['careercity02@outlook.com'],
-    email: 'careercity02@outlook.com',
+    emails: ['info@careercity.co.in'],
+    email: 'info@careercity.co.in',
     address: {
       office: 'Main Head office',
       road: 'Star Road',

@@ -103,8 +103,8 @@ export default function ContactSection() {
               <div>
                 <div className="contact-item-label">Official Email</div>
                 <div className="contact-item-val">
-                  <a href="mailto:careercity02@outlook.com" style={{ color: 'var(--navy)' }}>
-                    careercity02@outlook.com
+                  <a href="mailto:info@careercity.co.in" style={{ color: 'var(--navy)' }}>
+                    info@careercity.co.in
                   </a>
                 </div>
                 <div className="contact-item-sub">Send resumes or client requisitions</div>
