@@ -1,0 +1,32 @@
+[
+  {
+    "id": "rev-101",
+    "name": "Harpreet Singh Gill",
+    "role": "Branch Banking Manager",
+    "company": "Leading Private Sector Bank, Ludhiana",
+    "sector": "Banking Sector",
+    "rating": 5,
+    "comment": "Career City helped me transition into a Branch Manager role within three weeks. Their BFSI team understands retail banking and CASA targets thoroughly and prepares you for every interview round.",
+    "createdAt": "2026-03-18T10:30:00.000Z"
+  },
+  {
+    "id": "rev-102",
+    "name": "Ananya Malhotra",
+    "role": "Senior Wealth Relationship Manager",
+    "company": "Wealth & Broking Firm, Mumbai",
+    "sector": "Wealth Management & Broking",
+    "rating": 5,
+    "comment": "Very professional Pan-India recruitment support. They connected me directly with senior wealth leadership for an Affluent RM mandate with transparent package benchmarking.",
+    "createdAt": "2026-03-24T14:15:00.000Z"
+  },
+  {
+    "id": "rev-103",
+    "name": "Rajeshwar Sharma",
+    "role": "Regional Head – Franchise Acquisition",
+    "company": "Financial Services Group, Delhi NCR",
+    "sector": "B2B – Franchise Acquisition",
+    "rating": 5,
+    "comment": "We partnered with Career City to hire Business Development Managers and Regional Leaders across North India. The candidate screening quality and turnaround time were outstanding.",
+    "createdAt": "2026-03-29T09:45:00.000Z"
+  }
+]

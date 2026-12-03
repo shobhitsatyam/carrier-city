@@ -299,6 +299,71 @@ app.post('/api/appointments', (req, res) => {
   });
 });
 
+// 9. Reviews Endpoints (GET all reviews, POST a new review)
+const computeAverageRating = (reviews) => {
+  if (!reviews.length) return 5.0;
+  const sum = reviews.reduce((acc, r) => acc + (Number(r.rating) || 5), 0);
+  return Number((sum / reviews.length).toFixed(1));
+};
+
+app.get('/api/reviews', (req, res) => {
+  const reviews = readJsonFile('reviews.json');
+  res.json({
+    success: true,
+    total: reviews.length,
+    averageRating: computeAverageRating(reviews),
+    reviews
+  });
+});
+
+app.post('/api/reviews', (req, res) => {
+  const { name, role, company, sector, rating, comment } = req.body;
+
+  const trimmedName = (name || '').trim();
+  const trimmedComment = (comment || '').trim();
+  const numericRating = Number(rating);
+
+  if (!trimmedName || !trimmedComment) {
+    return res.status(400).json({
+      success: false,
+      message: 'Please provide your name and review message.'
+    });
+  }
+
+  if (!Number.isInteger(numericRating) || numericRating < 1 || numericRating > 5) {
+    return res.status(400).json({
+      success: false,
+      message: 'Please select a star rating between 1 and 5.'
+    });
+  }
+
+  const reviews = readJsonFile('reviews.json');
+  const newReview = {
+    id: 'rev-' + Date.now(),
+    name: trimmedName.slice(0, 80),
+    role: (role || '').trim().slice(0, 80) || 'Candidate / Client',
+    company: (company || '').trim().slice(0, 100),
+    sector: (sector || '').trim().slice(0, 80) || 'Banking & Financial Services',
+    rating: numericRating,
+    comment: trimmedComment.slice(0, 800),
+    createdAt: new Date().toISOString()
+  };
+
+  reviews.unshift(newReview);
+  writeJsonFile('reviews.json', reviews);
+
+  console.log(`[New Review Posted] ${newReview.name} (${newReview.rating}/5) - ${newReview.sector}`);
+
+  res.status(201).json({
+    success: true,
+    message: 'Thank you! Your review has been published on Career City.',
+    review: newReview,
+    reviews,
+    total: reviews.length,
+    averageRating: computeAverageRating(reviews)
+  });
+});
+
 // Start Server
 app.listen(PORT, () => {
   console.log(`===============================================`);

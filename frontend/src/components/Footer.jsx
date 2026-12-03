@@ -54,6 +54,7 @@ export default function Footer({ onOpenApply, onOpenAppointment }) {
               <li><a href="#why-choose" className="footer-link"><ChevronRight size={14} /> Why Choose Us</a></li>
               <li><a href="#services" className="footer-link"><ChevronRight size={14} /> Our Services</a></li>
               <li><a href="#jobs" className="footer-link"><ChevronRight size={14} /> Browse Job Openings</a></li>
+              <li><a href="#reviews" className="footer-link"><ChevronRight size={14} /> Client &amp; Candidate Reviews</a></li>
               <li><a href="#contact" className="footer-link"><ChevronRight size={14} /> Contact Us</a></li>
             </ul>
           </div>

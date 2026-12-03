@@ -84,6 +84,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
                 <li><a href="#why-choose" className="nav-link">Why Choose Us</a></li>
                 <li><a href="#services" className="nav-link">Services</a></li>
                 <li><a href="#jobs" className="nav-link">Job Openings</a></li>
+                <li><a href="#reviews" className="nav-link">Reviews</a></li>
                 <li><a href="#contact" className="nav-link">Contact</a></li>
               </ul>
             </nav>
@@ -137,6 +138,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
           <li><a href="#why-choose" className="drawer-link" onClick={closeMenu}>Why Choose Us</a></li>
           <li><a href="#services" className="drawer-link" onClick={closeMenu}>Our Services</a></li>
           <li><a href="#jobs" className="drawer-link" onClick={closeMenu}>Job Openings</a></li>
+          <li><a href="#reviews" className="drawer-link" onClick={closeMenu}>Reviews</a></li>
           <li><a href="#contact" className="drawer-link" onClick={closeMenu}>Contact Us</a></li>
         </ul>
 

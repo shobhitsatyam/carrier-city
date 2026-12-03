@@ -8,6 +8,7 @@ import WhyChooseSection from './components/WhyChooseSection';
 import AgencyOverview from './components/AgencyOverview';
 import ServicesSection from './components/ServicesSection';
 import JobBoard from './components/JobBoard';
+import ReviewsSection from './components/ReviewsSection';
 import ContactSection from './components/ContactSection';
 import Footer from './components/Footer';
 import EntryModal from './components/EntryModal';
@@ -100,13 +101,16 @@ export default function App() {
           onOpenAppointment={handleOpenAppointment}
         />
 
-        {/* 8. Live Interactive Job Board */}
+        {/* 9. Live Interactive Job Board */}
         <JobBoard 
           initialFilter={jobSearchFilter}
           onQuickApply={(job) => handleOpenApply(job)}
         />
 
-        {/* 9. Contact Us & Location */}
+        {/* 10. Candidate & Client Reviews */}
+        <ReviewsSection />
+
+        {/* 11. Contact Us & Location */}
         <ContactSection />
       </main>
 
