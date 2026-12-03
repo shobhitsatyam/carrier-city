@@ -373,7 +373,6 @@ export default function ReviewsSection() {
                   type="text"
                   name="name"
                   required
-                  placeholder="e.g. Simranjit Kaur"
                   value={formData.name}
                   onChange={handleChange}
                 />
@@ -386,7 +385,6 @@ export default function ReviewsSection() {
                     id="review-role"
                     type="text"
                     name="role"
-                    placeholder="e.g. Wealth RM / Candidate"
                     value={formData.role}
                     onChange={handleChange}
                   />
@@ -398,7 +396,6 @@ export default function ReviewsSection() {
                     id="review-company"
                     type="text"
                     name="company"
-                    placeholder="e.g. Private Bank, Ludhiana"
                     value={formData.company}
                     onChange={handleChange}
                   />
@@ -426,7 +423,6 @@ export default function ReviewsSection() {
                   name="comment"
                   rows={4}
                   required
-                  placeholder="Share how Career City supported your job search or hiring mandate..."
                   value={formData.comment}
                   onChange={handleChange}
                 />

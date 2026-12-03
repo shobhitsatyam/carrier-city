@@ -1,12 +1,12 @@
 import React, { useState } from 'react';
-import { 
-  Phone, 
-  Mail, 
-  MapPin, 
-  Clock, 
-  Send, 
-  CheckCircle2, 
-  MessageCircle, 
+import {
+  Phone,
+  Mail,
+  MapPin,
+  Clock,
+  Send,
+  CheckCircle2,
+  MessageCircle,
   Sparkles,
   AlertCircle
 } from 'lucide-react';
@@ -47,7 +47,7 @@ export default function ContactSection() {
         setIsSuccess(true);
         try {
           confetti({ particleCount: 60, spread: 60, origin: { y: 0.7 } });
-        } catch (e) {}
+        } catch (e) { }
       } else {
         setErrorMsg(data.message || 'Unable to submit your message. Please try again.');
       }
@@ -142,7 +142,7 @@ export default function ContactSection() {
             </div>
 
             {/* Direct WhatsApp Callout */}
-            <a 
+            <a
               href="https://wa.me/916280420062?text=Hello%20Career%20City,%20I%20am%20looking%20for%20assistance%20with%20career%20opportunities."
               target="_blank"
               rel="noopener noreferrer"
@@ -182,7 +182,7 @@ export default function ContactSection() {
                 <p style={{ color: 'var(--text-secondary)', lineHeight: 1.6, marginBottom: '1.5rem' }}>
                   Thank you for contacting Career City. One of our recruitment executives will get in touch with you shortly.
                 </p>
-                <button 
+                <button
                   onClick={() => {
                     setIsSuccess(false);
                     setFormData({ name: '', email: '', phone: '', subject: 'Job Inquiry / Candidate Support', message: '' });
@@ -204,12 +204,11 @@ export default function ContactSection() {
                 <div className="form-grid-2">
                   <div className="form-field">
                     <label htmlFor="contact-name">Your Name *</label>
-                    <input 
+                    <input
                       id="contact-name"
-                      type="text" 
-                      name="name" 
-                      required 
-                      placeholder="e.g. Jaspreet Kaur"
+                      type="text"
+                      name="name"
+                      required
                       value={formData.name}
                       onChange={handleChange}
                     />
@@ -217,11 +216,10 @@ export default function ContactSection() {
 
                   <div className="form-field">
                     <label htmlFor="contact-phone">Phone Number</label>
-                    <input 
+                    <input
                       id="contact-phone"
-                      type="tel" 
-                      name="phone" 
-                      placeholder="e.g. +91 6280420062"
+                      type="tel"
+                      name="phone"
                       value={formData.phone}
                       onChange={handleChange}
                     />
@@ -230,12 +228,11 @@ export default function ContactSection() {
 
                 <div className="form-field">
                   <label htmlFor="contact-email">Email Address *</label>
-                  <input 
+                  <input
                     id="contact-email"
-                    type="email" 
-                    name="email" 
-                    required 
-                    placeholder="e.g. jaspreet@example.com"
+                    type="email"
+                    name="email"
+                    required
                     value={formData.email}
                     onChange={handleChange}
                   />
@@ -243,9 +240,9 @@ export default function ContactSection() {
 
                 <div className="form-field">
                   <label htmlFor="contact-subject">Inquiry Subject</label>
-                  <select 
+                  <select
                     id="contact-subject"
-                    name="subject" 
+                    name="subject"
                     value={formData.subject}
                     onChange={handleChange}
                   >
@@ -259,20 +256,19 @@ export default function ContactSection() {
 
                 <div className="form-field">
                   <label htmlFor="contact-message">How Can We Help You? *</label>
-                  <textarea 
+                  <textarea
                     id="contact-message"
-                    name="message" 
-                    rows={4} 
-                    required 
-                    placeholder="Provide details about your query, desired job role, or organizational staffing needs..."
+                    name="message"
+                    rows={4}
+                    required
                     value={formData.message}
                     onChange={handleChange}
                   ></textarea>
                 </div>
 
-                <button 
-                  type="submit" 
-                  className="btn btn-primary btn-lg" 
+                <button
+                  type="submit"
+                  className="btn btn-primary btn-lg"
                   disabled={isSubmitting}
                   style={{ width: '100%', marginTop: '0.5rem' }}
                 >

@@ -80,7 +80,7 @@ export default function Hero({ onSearchSubmit, onOpenApply, onOpenAppointment })
                 <Search size={18} color="var(--primary)" />
                 <input 
                   type="text" 
-                  placeholder="Job title, skills, or keywords..."
+                  aria-label="Search jobs by title, skills, or keywords"
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
                 />

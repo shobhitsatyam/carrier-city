@@ -146,7 +146,6 @@ export default function ApplyModal({ isOpen, onClose, preselectedJob }) {
                     type="text" 
                     name="name" 
                     required 
-                    placeholder="e.g. Rahul Sharma"
                     value={formData.name}
                     onChange={handleChange}
                   />
@@ -159,7 +158,6 @@ export default function ApplyModal({ isOpen, onClose, preselectedJob }) {
                     type="tel" 
                     name="phone" 
                     required 
-                    placeholder="e.g. +91 9876543210"
                     value={formData.phone}
                     onChange={handleChange}
                   />
@@ -174,7 +172,6 @@ export default function ApplyModal({ isOpen, onClose, preselectedJob }) {
                     type="email" 
                     name="email" 
                     required 
-                    placeholder="e.g. rahul@example.com"
                     value={formData.email}
                     onChange={handleChange}
                   />
@@ -203,7 +200,6 @@ export default function ApplyModal({ isOpen, onClose, preselectedJob }) {
                   id="apply-role"
                   type="text" 
                   name="preferredRole" 
-                  placeholder="e.g. Full Stack Developer, HR Specialist, Sales Manager"
                   value={formData.preferredRole}
                   onChange={handleChange}
                 />
@@ -215,7 +211,6 @@ export default function ApplyModal({ isOpen, onClose, preselectedJob }) {
                   id="apply-linkedin"
                   type="url" 
                   name="linkedin" 
-                  placeholder="https://linkedin.com/in/username"
                   value={formData.linkedin}
                   onChange={handleChange}
                 />
@@ -257,7 +252,6 @@ export default function ApplyModal({ isOpen, onClose, preselectedJob }) {
                   id="apply-notes"
                   name="notes" 
                   rows={3} 
-                  placeholder="Tell us briefly about your current CTC, expected CTC, notice period, and preferred location..."
                   value={formData.notes}
                   onChange={handleChange}
                 ></textarea>

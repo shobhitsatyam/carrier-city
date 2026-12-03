@@ -121,7 +121,6 @@ export default function AppointmentModal({ isOpen, onClose }) {
                     id="apt-name"
                     type="text" 
                     required 
-                    placeholder="e.g. Gurpreet Singh"
                     value={formData.name}
                     onChange={(e) => setFormData({ ...formData, name: e.target.value })}
                   />
@@ -133,7 +132,6 @@ export default function AppointmentModal({ isOpen, onClose }) {
                     id="apt-phone"
                     type="tel" 
                     required 
-                    placeholder="e.g. +91 6280420062"
                     value={formData.phone}
                     onChange={(e) => setFormData({ ...formData, phone: e.target.value })}
                   />
@@ -171,7 +169,6 @@ export default function AppointmentModal({ isOpen, onClose }) {
                 <textarea 
                   id="apt-notes"
                   rows={2}
-                  placeholder="e.g. Looking to transition into IT sales or need advice on switching to full stack development..."
                   value={formData.notes}
                   onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
                 ></textarea>

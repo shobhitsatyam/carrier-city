@@ -6,6 +6,15 @@ import './EntryModal.css';
 export default function EntryModal({ isOpen, onClose, onLearnMore }) {
   const [dontShowAgain, setDontShowAgain] = useState(false);
 
+  useEffect(() => {
+    if (!isOpen) return;
+    const handleKeyDown = (e) => {
+      if (e.key === 'Escape') onClose();
+    };
+    window.addEventListener('keydown', handleKeyDown);
+    return () => window.removeEventListener('keydown', handleKeyDown);
+  }, [isOpen, onClose]);
+
   if (!isOpen) return null;
 
   const handleClose = () => {
@@ -25,7 +34,7 @@ export default function EntryModal({ isOpen, onClose, onLearnMore }) {
       <div className="entry-modal-card" onClick={(e) => e.stopPropagation()}>
         {/* Banner with Logo */}
         <div className="entry-modal-banner">
-          <button className="entry-close-btn" onClick={handleClose} aria-label="Close modal">
+          <button type="button" className="entry-close-btn" onClick={handleClose} aria-label="Close modal">
             <X size={18} />
           </button>
           <Logo size="md" variant="light" />

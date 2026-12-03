@@ -255,7 +255,7 @@ export default function JobBoard({ initialFilter, onQuickApply }) {
               <Search size={18} className="job-input-icon" />
               <input 
                 type="text" 
-                placeholder="Search by role, skills, keywords..."
+                aria-label="Search jobs by role, skills, or keywords"
                 value={searchTerm}
                 onChange={(e) => setSearchTerm(e.target.value)}
               />
