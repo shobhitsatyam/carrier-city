@@ -71,7 +71,7 @@ export default function Navbar({ onOpenApply, onOpenAppointment }) {
         <div className="container">
           <div className="main-nav-inner">
             {/* Logo */}
-            <a href="#hero">
+            <a href="#hero" style={{ flexShrink: 0 }}>
               <Logo size="md" />
             </a>
 
