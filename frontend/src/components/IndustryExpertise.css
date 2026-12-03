@@ -1,6 +1,6 @@
 /* Industry Expertise Section */
 .expertise-section {
-  padding: 5.5rem 0;
+  padding: 2.75rem 0;
   background: var(--bg-soft, #f8fafc);
   position: relative;
 }
@@ -8,14 +8,14 @@
 .expertise-grid {
   display: grid;
   grid-template-columns: repeat(4, 1fr);
-  gap: 1.5rem;
+  gap: 1.15rem;
 }
 
 .expertise-card {
   background: #ffffff;
   border: 1px solid var(--border-light);
   border-radius: var(--radius-lg);
-  padding: 1.75rem 1.5rem;
+  padding: 1.35rem 1.25rem;
   box-shadow: var(--shadow-sm);
   transition: all var(--transition-normal);
   display: flex;

@@ -84,7 +84,7 @@ export default function AboutSection({ onOpenApply }) {
               </div>
             </div>
 
-            <div style={{ marginTop: '2.25rem', display: 'flex', gap: '1rem', flexWrap: 'wrap' }}>
+            <div style={{ marginTop: '1.35rem', display: 'flex', gap: '0.85rem', flexWrap: 'wrap' }}>
               <button onClick={onOpenApply} className="btn btn-primary">
                 <span>Join Our Talent Network</span>
               </button>
